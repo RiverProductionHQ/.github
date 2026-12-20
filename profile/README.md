@@ -4,9 +4,9 @@
 
 ## Make a short video
 
-[![Two sample loops from River Flow Lite](https://raw.githubusercontent.com/RiverProductionHQ/river-flow-lite/main/demo.gif)](https://github.com/RiverProductionHQ/river-flow-lite)
+[![Two sample loops from River Flow Lite](https://raw.githubusercontent.com/RiverProductionHQ/river-flow-lite/main/demo.gif)](https://riverproductionhq.github.io/river-flow-lite/)
 
-[**Get Flow Lite →**](https://github.com/RiverProductionHQ/river-flow-lite) · [Download the editor ZIP](https://github.com/RiverProductionHQ/river-flow-lite/archive/refs/heads/main.zip)
+[**Open the editor →**](https://riverproductionhq.github.io/river-flow-lite/) · [Download the editor ZIP](https://github.com/RiverProductionHQ/river-flow-lite/archive/refs/heads/main.zip)
 
 We build tools for the steps between an idea and a finished post. Start with a clip in your browser or bring a recording of your own.
 
@@ -19,7 +19,7 @@ We build tools for the steps between an idea and a finished post. Start with a c
 
 ## По-русски
 
-[Сделать ролик](https://github.com/RiverProductionHQ/river-flow-lite) · [Распознать речь](https://github.com/RiverProductionHQ/river-autosubs/blob/main/README.ru.md) · [Изменить формат видео](https://github.com/RiverProductionHQ/river-video-tools/blob/main/README.ru.md) · [Подключить ИИ](https://github.com/RiverProductionHQ/river-publisher-mcp/blob/main/README.ru.md)
+[Сделать ролик](https://riverproductionhq.github.io/river-flow-lite/) · [Распознать речь](https://github.com/RiverProductionHQ/river-autosubs/blob/main/README.ru.md) · [Изменить формат видео](https://github.com/RiverProductionHQ/river-video-tools/blob/main/README.ru.md) · [Подключить ИИ](https://github.com/RiverProductionHQ/river-publisher-mcp/blob/main/README.ru.md)
 
 Скачай [Flow Lite](https://github.com/RiverProductionHQ/river-flow-lite/blob/main/README.ru.md) и открой файл index.html в браузере. Впиши название, выбери цвет и сохрани ролик. Если нужно подготовить посты для нескольких каналов, посмотри [River Publisher](https://riverproduction.ru/produkty/river-publisher/).
 
