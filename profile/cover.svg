@@ -10,76 +10,76 @@
 <text x="54" y="221" font-size="80" font-weight="700" letter-spacing="-4">River Production</text>
 <text x="60" y="278" font-size="30" fill="#d0cfcf">Open tools for video creators</text>
 </g>
-<path d="M 525 387.0 C 760 353.0, 848 21.0, 999 96.0 S 1200 310.0, 1390 35.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 385.4 C 760 346.6, 848 27.5, 999 99.1 S 1200 305.6, 1390 33.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 383.8 C 760 340.2, 848 34.0, 999 102.2 S 1200 301.2, 1390 32.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 382.2 C 760 333.8, 848 40.5, 999 105.3 S 1200 296.8, 1390 30.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 380.6 C 760 327.4, 848 47.0, 999 108.4 S 1200 292.4, 1390 29.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 379.0 C 760 321.0, 848 53.5, 999 111.5 S 1200 288.0, 1390 28.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 377.4 C 760 314.6, 848 60.0, 999 114.6 S 1200 283.6, 1390 26.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 375.8 C 760 308.2, 848 66.5, 999 117.7 S 1200 279.2, 1390 25.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 374.2 C 760 301.8, 848 73.0, 999 120.8 S 1200 274.8, 1390 23.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 372.6 C 760 295.4, 848 79.5, 999 123.9 S 1200 270.4, 1390 22.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 371.0 C 760 289.0, 848 86.0, 999 127.0 S 1200 266.0, 1390 21.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 369.4 C 760 282.6, 848 92.5, 999 130.1 S 1200 261.6, 1390 19.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 367.8 C 760 276.2, 848 99.0, 999 133.2 S 1200 257.2, 1390 18.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 366.2 C 760 269.8, 848 105.5, 999 136.3 S 1200 252.8, 1390 16.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 364.6 C 760 263.4, 848 112.0, 999 139.4 S 1200 248.4, 1390 15.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 363.0 C 760 257.0, 848 118.5, 999 142.5 S 1200 244.0, 1390 14.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 361.4 C 760 250.6, 848 125.0, 999 145.6 S 1200 239.6, 1390 12.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 359.8 C 760 244.2, 848 131.5, 999 148.7 S 1200 235.2, 1390 11.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 358.2 C 760 237.8, 848 138.0, 999 151.8 S 1200 230.8, 1390 9.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 356.6 C 760 231.4, 848 144.5, 999 154.9 S 1200 226.4, 1390 8.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 355.0 C 760 225.0, 848 151.0, 999 158.0 S 1200 222.0, 1390 7.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 353.4 C 760 218.6, 848 157.5, 999 161.1 S 1200 217.6, 1390 5.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 351.8 C 760 212.2, 848 164.0, 999 164.2 S 1200 213.2, 1390 4.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 350.2 C 760 205.8, 848 170.5, 999 167.3 S 1200 208.8, 1390 2.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 348.6 C 760 199.4, 848 177.0, 999 170.4 S 1200 204.4, 1390 1.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 347.0 C 760 193.0, 848 183.5, 999 173.5 S 1200 200.0, 1390 0.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 345.4 C 760 186.6, 848 190.0, 999 176.6 S 1200 195.6, 1390 -1.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 343.8 C 760 180.2, 848 196.5, 999 179.7 S 1200 191.2, 1390 -2.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 342.2 C 760 173.8, 848 203.0, 999 182.8 S 1200 186.8, 1390 -4.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 340.6 C 760 167.4, 848 209.5, 999 185.9 S 1200 182.4, 1390 -5.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 339.0 C 760 161.0, 848 216.0, 999 189.0 S 1200 178.0, 1390 -7.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 337.4 C 760 154.6, 848 222.5, 999 192.1 S 1200 173.6, 1390 -8.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 335.8 C 760 148.2, 848 229.0, 999 195.2 S 1200 169.2, 1390 -9.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 334.2 C 760 141.8, 848 235.5, 999 198.3 S 1200 164.8, 1390 -11.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 332.6 C 760 135.4, 848 242.0, 999 201.4 S 1200 160.4, 1390 -12.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 331.0 C 760 129.0, 848 248.5, 999 204.5 S 1200 156.0, 1390 -14.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 329.4 C 760 122.6, 848 255.0, 999 207.6 S 1200 151.6, 1390 -15.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 327.8 C 760 116.2, 848 261.5, 999 210.7 S 1200 147.2, 1390 -16.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 326.2 C 760 109.8, 848 268.0, 999 213.8 S 1200 142.8, 1390 -18.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 324.6 C 760 103.4, 848 274.5, 999 216.9 S 1200 138.4, 1390 -19.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 323.0 C 760 97.0, 848 281.0, 999 220.0 S 1200 134.0, 1390 -21.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 321.4 C 760 90.6, 848 287.5, 999 223.1 S 1200 129.6, 1390 -22.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 319.8 C 760 84.2, 848 294.0, 999 226.2 S 1200 125.2, 1390 -23.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 318.2 C 760 77.8, 848 300.5, 999 229.3 S 1200 120.8, 1390 -25.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 316.6 C 760 71.4, 848 307.0, 999 232.4 S 1200 116.4, 1390 -26.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 315.0 C 760 65.0, 848 313.5, 999 235.5 S 1200 112.0, 1390 -28.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 313.4 C 760 58.6, 848 320.0, 999 238.6 S 1200 107.6, 1390 -29.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 311.8 C 760 52.2, 848 326.5, 999 241.7 S 1200 103.2, 1390 -30.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 310.2 C 760 45.8, 848 333.0, 999 244.8 S 1200 98.8, 1390 -32.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 308.6 C 760 39.4, 848 339.5, 999 247.9 S 1200 94.4, 1390 -33.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 307.0 C 760 33.0, 848 346.0, 999 251.0 S 1200 90.0, 1390 -35.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 305.4 C 760 26.6, 848 352.5, 999 254.1 S 1200 85.6, 1390 -36.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 303.8 C 760 20.2, 848 359.0, 999 257.2 S 1200 81.2, 1390 -37.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 302.2 C 760 13.8, 848 365.5, 999 260.3 S 1200 76.8, 1390 -39.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 300.6 C 760 7.4, 848 372.0, 999 263.4 S 1200 72.4, 1390 -40.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 299.0 C 760 1.0, 848 378.5, 999 266.5 S 1200 68.0, 1390 -42.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 297.4 C 760 -5.4, 848 385.0, 999 269.6 S 1200 63.6, 1390 -43.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 295.8 C 760 -11.8, 848 391.5, 999 272.7 S 1200 59.2, 1390 -44.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 294.2 C 760 -18.2, 848 398.0, 999 275.8 S 1200 54.8, 1390 -46.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 292.6 C 760 -24.6, 848 404.5, 999 278.9 S 1200 50.4, 1390 -47.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 291.0 C 760 -31.0, 848 411.0, 999 282.0 S 1200 46.0, 1390 -49.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 289.4 C 760 -37.4, 848 417.5, 999 285.1 S 1200 41.6, 1390 -50.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 287.8 C 760 -43.8, 848 424.0, 999 288.2 S 1200 37.2, 1390 -51.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 286.2 C 760 -50.2, 848 430.5, 999 291.3 S 1200 32.8, 1390 -53.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 284.6 C 760 -56.6, 848 437.0, 999 294.4 S 1200 28.4, 1390 -54.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 283.0 C 760 -63.0, 848 443.5, 999 297.5 S 1200 24.0, 1390 -56.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 281.4 C 760 -69.4, 848 450.0, 999 300.6 S 1200 19.6, 1390 -57.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 279.8 C 760 -75.8, 848 456.5, 999 303.7 S 1200 15.2, 1390 -58.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 278.2 C 760 -82.2, 848 463.0, 999 306.8 S 1200 10.8, 1390 -60.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 276.6 C 760 -88.6, 848 469.5, 999 309.9 S 1200 6.4, 1390 -61.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 275.0 C 760 -95.0, 848 476.0, 999 313.0 S 1200 2.0, 1390 -63.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
-<path d="M 525 273.4 C 760 -101.4, 848 482.5, 999 316.1 S 1200 -2.4, 1390 -64.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 387.0 C 760 353.0, 848 21.0, 999 96.0 S 1200 310.0, 1390 35.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 385.4 C 760 346.6, 848 27.5, 999 99.1 S 1200 305.6, 1390 33.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 383.8 C 760 340.2, 848 34.0, 999 102.2 S 1200 301.2, 1390 32.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 382.2 C 760 333.8, 848 40.5, 999 105.3 S 1200 296.8, 1390 30.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 380.6 C 760 327.4, 848 47.0, 999 108.4 S 1200 292.4, 1390 29.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 379.0 C 760 321.0, 848 53.5, 999 111.5 S 1200 288.0, 1390 28.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 377.4 C 760 314.6, 848 60.0, 999 114.6 S 1200 283.6, 1390 26.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 375.8 C 760 308.2, 848 66.5, 999 117.7 S 1200 279.2, 1390 25.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 374.2 C 760 301.8, 848 73.0, 999 120.8 S 1200 274.8, 1390 23.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 372.6 C 760 295.4, 848 79.5, 999 123.9 S 1200 270.4, 1390 22.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 371.0 C 760 289.0, 848 86.0, 999 127.0 S 1200 266.0, 1390 21.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 369.4 C 760 282.6, 848 92.5, 999 130.1 S 1200 261.6, 1390 19.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 367.8 C 760 276.2, 848 99.0, 999 133.2 S 1200 257.2, 1390 18.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 366.2 C 760 269.8, 848 105.5, 999 136.3 S 1200 252.8, 1390 16.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 364.6 C 760 263.4, 848 112.0, 999 139.4 S 1200 248.4, 1390 15.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 363.0 C 760 257.0, 848 118.5, 999 142.5 S 1200 244.0, 1390 14.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 361.4 C 760 250.6, 848 125.0, 999 145.6 S 1200 239.6, 1390 12.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 359.8 C 760 244.2, 848 131.5, 999 148.7 S 1200 235.2, 1390 11.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 358.2 C 760 237.8, 848 138.0, 999 151.8 S 1200 230.8, 1390 9.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 356.6 C 760 231.4, 848 144.5, 999 154.9 S 1200 226.4, 1390 8.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 355.0 C 760 225.0, 848 151.0, 999 158.0 S 1200 222.0, 1390 7.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 353.4 C 760 218.6, 848 157.5, 999 161.1 S 1200 217.6, 1390 5.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 351.8 C 760 212.2, 848 164.0, 999 164.2 S 1200 213.2, 1390 4.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 350.2 C 760 205.8, 848 170.5, 999 167.3 S 1200 208.8, 1390 2.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 348.6 C 760 199.4, 848 177.0, 999 170.4 S 1200 204.4, 1390 1.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 347.0 C 760 193.0, 848 183.5, 999 173.5 S 1200 200.0, 1390 0.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 345.4 C 760 186.6, 848 190.0, 999 176.6 S 1200 195.6, 1390 -1.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 343.8 C 760 180.2, 848 196.5, 999 179.7 S 1200 191.2, 1390 -2.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 342.2 C 760 173.8, 848 203.0, 999 182.8 S 1200 186.8, 1390 -4.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 340.6 C 760 167.4, 848 209.5, 999 185.9 S 1200 182.4, 1390 -5.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 339.0 C 760 161.0, 848 216.0, 999 189.0 S 1200 178.0, 1390 -7.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 337.4 C 760 154.6, 848 222.5, 999 192.1 S 1200 173.6, 1390 -8.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 335.8 C 760 148.2, 848 229.0, 999 195.2 S 1200 169.2, 1390 -9.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 334.2 C 760 141.8, 848 235.5, 999 198.3 S 1200 164.8, 1390 -11.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 332.6 C 760 135.4, 848 242.0, 999 201.4 S 1200 160.4, 1390 -12.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 331.0 C 760 129.0, 848 248.5, 999 204.5 S 1200 156.0, 1390 -14.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 329.4 C 760 122.6, 848 255.0, 999 207.6 S 1200 151.6, 1390 -15.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 327.8 C 760 116.2, 848 261.5, 999 210.7 S 1200 147.2, 1390 -16.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 326.2 C 760 109.8, 848 268.0, 999 213.8 S 1200 142.8, 1390 -18.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 324.6 C 760 103.4, 848 274.5, 999 216.9 S 1200 138.4, 1390 -19.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 323.0 C 760 97.0, 848 281.0, 999 220.0 S 1200 134.0, 1390 -21.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 321.4 C 760 90.6, 848 287.5, 999 223.1 S 1200 129.6, 1390 -22.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 319.8 C 760 84.2, 848 294.0, 999 226.2 S 1200 125.2, 1390 -23.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 318.2 C 760 77.8, 848 300.5, 999 229.3 S 1200 120.8, 1390 -25.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 316.6 C 760 71.4, 848 307.0, 999 232.4 S 1200 116.4, 1390 -26.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 315.0 C 760 65.0, 848 313.5, 999 235.5 S 1200 112.0, 1390 -28.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 313.4 C 760 58.6, 848 320.0, 999 238.6 S 1200 107.6, 1390 -29.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 311.8 C 760 52.2, 848 326.5, 999 241.7 S 1200 103.2, 1390 -30.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 310.2 C 760 45.8, 848 333.0, 999 244.8 S 1200 98.8, 1390 -32.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 308.6 C 760 39.4, 848 339.5, 999 247.9 S 1200 94.4, 1390 -33.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 307.0 C 760 33.0, 848 346.0, 999 251.0 S 1200 90.0, 1390 -35.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 305.4 C 760 26.6, 848 352.5, 999 254.1 S 1200 85.6, 1390 -36.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 303.8 C 760 20.2, 848 359.0, 999 257.2 S 1200 81.2, 1390 -37.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 302.2 C 760 13.8, 848 365.5, 999 260.3 S 1200 76.8, 1390 -39.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 300.6 C 760 7.4, 848 372.0, 999 263.4 S 1200 72.4, 1390 -40.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 299.0 C 760 1.0, 848 378.5, 999 266.5 S 1200 68.0, 1390 -42.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 297.4 C 760 -5.4, 848 385.0, 999 269.6 S 1200 63.6, 1390 -43.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 295.8 C 760 -11.8, 848 391.5, 999 272.7 S 1200 59.2, 1390 -44.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 294.2 C 760 -18.2, 848 398.0, 999 275.8 S 1200 54.8, 1390 -46.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 292.6 C 760 -24.6, 848 404.5, 999 278.9 S 1200 50.4, 1390 -47.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 291.0 C 760 -31.0, 848 411.0, 999 282.0 S 1200 46.0, 1390 -49.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 289.4 C 760 -37.4, 848 417.5, 999 285.1 S 1200 41.6, 1390 -50.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 287.8 C 760 -43.8, 848 424.0, 999 288.2 S 1200 37.2, 1390 -51.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 286.2 C 760 -50.2, 848 430.5, 999 291.3 S 1200 32.8, 1390 -53.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 284.6 C 760 -56.6, 848 437.0, 999 294.4 S 1200 28.4, 1390 -54.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 283.0 C 760 -63.0, 848 443.5, 999 297.5 S 1200 24.0, 1390 -56.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 281.4 C 760 -69.4, 848 450.0, 999 300.6 S 1200 19.6, 1390 -57.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 279.8 C 760 -75.8, 848 456.5, 999 303.7 S 1200 15.2, 1390 -58.8" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 278.2 C 760 -82.2, 848 463.0, 999 306.8 S 1200 10.8, 1390 -60.2" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 276.6 C 760 -88.6, 848 469.5, 999 309.9 S 1200 6.4, 1390 -61.6" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 275.0 C 760 -95.0, 848 476.0, 999 313.0 S 1200 2.0, 1390 -63.0" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
+<path transform="translate(270 0) scale(.79 1)" d="M 525 273.4 C 760 -101.4, 848 482.5, 999 316.1 S 1200 -2.4, 1390 -64.4" stroke="url(#wave)" stroke-width="1.7" fill="none"/>
 </svg>

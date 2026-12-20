@@ -1,8 +1,8 @@
-![River Production. Open tools for video creators](https://raw.githubusercontent.com/RiverProductionHQ/.github/main/profile/cover.svg)
+![River Production. Open tools for video creators](https://raw.githubusercontent.com/RiverProductionHQ/.github/main/profile/cover.svg?v=2)
 
 [Studio](https://riverproduction.ru/) · [River Publisher](https://riverproduction.ru/produkty/river-publisher/) · [Русский](#по-русски)
 
-## Make a short video
+## [Make a short video →](https://riverproductionhq.github.io/river-flow-lite/)
 
 [![Two sample loops from River Flow Lite](https://raw.githubusercontent.com/RiverProductionHQ/river-flow-lite/main/demo.gif)](https://riverproductionhq.github.io/river-flow-lite/)
 
